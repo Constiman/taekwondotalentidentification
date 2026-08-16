@@ -28,60 +28,76 @@ BAND_COLORS = {
 
 TEST_DESCRIPTIONS = {
     "anthropometry": (
-        "Body Mass Index (BMI), computed automatically from the weight (kg) and height (cm) "
-        "entered above: BMI = weight / height². Not a performed test."
+        "Body mass: calibrated digital scale, participant in underwear. Height: stadiometer, "
+        "standing upright, heels against the back of the plate. Sitting height: same stadiometer, "
+        "seated with a straight back against the backboard; leg length = standing height − sitting "
+        "height. Arm span: tape measure, fingertip to fingertip, arms extended horizontally at "
+        "shoulder height. This tool scores BMI (weight / height²) only — sitting height, leg length "
+        "and arm span are part of the full protocol but not entered or scored here. "
+        "Source: this battery's methods chapter, Appendix X.1."
     ),
     "tapping": (
-        "Foot tapping frequency (Hz). This battery uses FOOT tapping specifically — not Eurofit's "
-        "hand plate-tapping test, which uses a different limb and apparatus and is therefore not "
-        "used as this test's reference. Scored against a >12 Hz criterion threshold, not a percentile. "
-        "Source: Hottenrott & Hoos (2013)."
+        "Performed on an even, firm surface with two marked adjacent squares. Standing with one foot "
+        "on each square, alternate foot contacts between the squares as rapidly as possible for 15 "
+        "seconds, counted by an examiner. Two attempts with adequate rest between them; best result "
+        "recorded. Athlete must be fatigue-free before testing. Scored against a >12 Hz criterion "
+        "threshold, not a percentile. Source: this battery's methods chapter, Appendix X.2; "
+        "threshold: Hottenrott & Hoos (2013)."
     ),
     "broad_jump": (
-        "Standing broad jump: feet shoulder-width apart, arm swing, knee bend, then jump forward and "
-        "land on two feet. Distance is measured from the start line to the nearest heel on landing. "
-        "Source: Tomkinson et al. (2018), Eurofit — exact protocol match to this battery."
+        "Standing behind a marked line, feet shoulder-width apart. After a preparatory arm "
+        "countermovement and knee bend, jump forward as far as possible and land on both feet. "
+        "Distance is measured from the front edge of the start line to the nearest heel on landing. "
+        "Three attempts; best result recorded (cm). "
+        "Source: this battery's methods chapter, Appendix X.3."
     ),
     "vertical_jump": (
-        "Vertical jump, wall method (approximates a countermovement jump, CMJ). Exact administration "
-        "(reach marking, jump technique) is not specified in the reference data — follow this "
-        "battery's methods chapter. Source: Pion et al. (2019), elite taekwondo reference."
+        "Wall method: standing flat-footed next to a calibrated wall, mark standing reach height "
+        "with the dominant arm. Then perform a maximal countermovement jump with arm swing and mark "
+        "the highest point reached; jump height = jump-reach − standing-reach. Where a contact mat "
+        "is available, jump height is calculated from flight time instead. Three attempts; best "
+        "result recorded (cm). Source: this battery's methods chapter, Appendix X.4."
     ),
     "sit_reach": (
-        "Seated sit-and-reach: sit with legs straight, feet flat against the box, and reach forward "
-        "as far as possible along the scale. Box convention: a score of 15 cm corresponds to the "
-        "fingertips reaching the toes — match this zero-point to your box's calibration. "
-        "Source: Tomkinson et al. (2018), Eurofit."
+        "Seated, legs fully extended, feet flat against a standardised measuring box. Box "
+        "zero-point: 15 cm at the toes. Arms extended, hands overlapping, reach forward slowly "
+        "without bending the knees and hold for 2 seconds. Three attempts; best result recorded "
+        "(cm). Source: this battery's methods chapter, Appendix X.8."
     ),
     "sit_ups_40": (
-        "Maximum sit-ups completed in 40 seconds (Deutscher Motorik-Test 'Sit-ups' item; duration "
-        "changed from the DMT's original 60 s to 40 s to match this battery). Exact form (hand "
-        "position, knee angle) is not specified in the reference data — follow this battery's "
-        "methods chapter. Source: Bos et al. (2008)."
+        "Supine, knees bent ~90°, feet flat and secured (partner or fixed bar), arms crossed over "
+        "the chest or fingertips at the temples. A complete repetition: rise until the elbows touch "
+        "the knees, then return until the upper back touches the floor. Maximum repetitions in 40 "
+        "seconds recorded. Source: this battery's methods chapter, Appendix X.5."
     ),
     "push_ups_40": (
-        "Maximum push-ups completed in 40 seconds (Deutscher Motorik-Test 'Liegestütz' item; "
-        "duration changed from 60 s / untimed to 40 s to match this battery). Exact form is not "
-        "specified in the reference data — follow this battery's methods chapter. "
-        "Source: Bos et al. (2008)."
+        "Prone, hands slightly wider than shoulder-width, arms fully extended, body in a straight "
+        "line from head to heels. A complete repetition: lower the chest until the elbows reach "
+        "~90°, then return to the start position. Maximum repetitions in 40 seconds recorded. "
+        "Source: this battery's methods chapter, Appendix X.6."
     ),
     "squats_60": (
-        "Maximum bodyweight squats completed in 60 seconds. No standardized, peer-reviewed protocol "
-        "exists for this item (see the placeholder warning below) — exact form is not specified in "
-        "the reference data; follow this battery's methods chapter."
+        "Standing, feet slightly wider than shoulder-width, toes angled 15–30° outward, arms "
+        "extended forward or crossed over the chest. A complete repetition: descend until the "
+        "thighs are parallel to the floor, then return to full standing extension. Maximum "
+        "correctly completed repetitions in 60 seconds recorded. "
+        "Source: this battery's methods chapter, Appendix X.7."
     ),
     "flamingo_balance": (
-        "Stand on the dominant leg on a narrow (~3 cm) beam, free leg bent so its foot rests against "
-        "the standing leg's thigh, hands on hips. Count the number of falls (foot touches the ground, "
-        "or a restart is needed) within 60 seconds — fewer falls is better. "
-        "Source: Tomkinson et al. (2018), Eurofit."
+        "Stand on the dominant leg on a narrow beam, hands on the hips, free leg flexed with its "
+        "foot held against the standing leg's thigh. If no standardised beam is available, a "
+        "stable, narrow raised surface of comparable width (e.g. a punching pad or yoga block) may "
+        "be substituted. Count the number of falls (free foot touches the ground, or a restart is "
+        "needed) within 60 seconds — fewer falls is better. "
+        "Source: this battery's methods chapter, Appendix X.9."
     ),
     "yoyo_vo2max": (
-        "Yo-Yo Intermittent Recovery Test Level 1: run 20 m out and 20 m back (40 m total) between "
-        "two markers, paced by audio signals that periodically increase the required speed, with a "
-        "10-second active recovery between each 40 m shuttle. The test ends when you can no longer "
-        "keep pace. Record the level.shuttle reached, as on the official recording sheet. "
-        "Source: theyoyotest.com; VO2max conversion: Formalioni et al. (2020)."
+        "Repeated 20 m shuttle runs between a starting, turning and finishing line at progressively "
+        "increasing speed, controlled by audio signal. Between shuttles: a 10-second active recovery "
+        "(5 m out-and-back jogging). The test ends when the athlete fails to reach the line in time "
+        "on two consecutive occasions. Record the final completed level.shuttle reached, as on the "
+        "recording sheet. Source: this battery's methods chapter, Appendix X.10; "
+        "VO2max conversion: Formalioni et al. (2020)."
     ),
 }
 
